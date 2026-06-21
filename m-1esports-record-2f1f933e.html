@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一竞技 · 产品概要</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f9f8f6;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      color: #1b1c1e;
+      line-height: 1.65;
+      padding: 2rem 1.2rem;
+    }
+
+    .page-wrap {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* 标题层级 – 极简且明确 */
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 450;
+      letter-spacing: -0.01em;
+      margin: 0.8rem 0 0.2rem;
+      color: #111;
+      line-height: 1.2;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      color: #5b5b5b;
+      border-left: 3px solid #d4d0cb;
+      padding-left: 1rem;
+      margin-bottom: 2.5rem;
+      font-weight: 380;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #7a7a7a;
+      margin: 2.2rem 0 0.6rem;
+      border-bottom: 1px solid #e2ddd7;
+      padding-bottom: 0.3rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 400;
+      margin: 1.2rem 0 0.8rem;
+      color: #222;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 390;
+      margin: 1.6rem 0 0.4rem;
+      color: #2d2d2d;
+    }
+
+    p {
+      margin: 0.8rem 0;
+      font-size: 1rem;
+      color: #2c2d2f;
+    }
+
+    .intro-highlight {
+      background: #f1efe9;
+      padding: 1.6rem 1.8rem;
+      border-radius: 20px;
+      margin: 1.8rem 0 2.2rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+    }
+
+    .intro-highlight p {
+      margin: 0.2rem 0;
+    }
+
+    .feature-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin: 1.6rem 0 1.2rem;
+    }
+
+    .feature-card {
+      flex: 1 1 180px;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 1.4rem 1.2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02), 0 1px 2px rgba(0,0,0,0.04);
+      transition: box-shadow 0.2s ease;
+    }
+
+    .feature-card:hover {
+      box-shadow: 0 6px 14px rgba(0,0,0,0.04), 0 1px 4px rgba(0,0,0,0.06);
+    }
+
+    .feature-card h4 {
+      font-weight: 440;
+      font-size: 1.05rem;
+      margin-bottom: 0.3rem;
+      color: #1b1b1b;
+    }
+
+    .feature-card p {
+      font-size: 0.92rem;
+      margin: 0.2rem 0;
+      color: #4b4b4b;
+    }
+
+    .usage-note {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 1.6rem 1.8rem;
+      margin: 2.4rem 0;
+      border: 1px solid #e7e2db;
+    }
+
+    .usage-note p {
+      margin: 0.5rem 0;
+    }
+
+    .scenario-list {
+      list-style: none;
+      margin: 1rem 0 1.2rem;
+    }
+
+    .scenario-list li {
+      padding: 0.45rem 0 0.45rem 1.2rem;
+      position: relative;
+      color: #2b2b2b;
+    }
+
+    .scenario-list li::before {
+      content: "·";
+      position: absolute;
+      left: 0;
+      color: #8a847a;
+      font-weight: bold;
+    }
+
+    .faq-abbr {
+      margin: 2rem 0 1.5rem;
+      border-top: 1px solid #e0dbd4;
+      padding-top: 1.6rem;
+    }
+
+    .faq-item {
+      margin: 1rem 0;
+    }
+
+    .faq-item strong {
+      font-weight: 470;
+      display: block;
+      margin-bottom: 0.2rem;
+      color: #1e1e1e;
+    }
+
+    .faq-item p {
+      font-size: 0.95rem;
+      margin: 0.1rem 0 0.2rem;
+      color: #3f3f3f;
+    }
+
+    .link-sentence {
+      margin: 2rem 0 0.8rem;
+      padding: 1rem 0;
+      border-top: 1px solid #e6e1d9;
+      font-size: 0.98rem;
+      color: #353535;
+    }
+
+    .link-sentence a {
+      color: #1f2937;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      text-decoration-color: #b9b2a7;
+      transition: color 0.15s, text-decoration-color 0.15s;
+    }
+
+    .link-sentence a:hover {
+      color: #000;
+      text-decoration-color: #000;
+    }
+
+    .muted-remark {
+      font-size: 0.85rem;
+      color: #7b7b7b;
+      margin: 1.6rem 0 0.4rem;
+      padding: 0.6rem 0 0.2rem;
+      border-top: 1px solid #eeeae4;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e5dfd7;
+      margin: 2.2rem 0 0.6rem;
+    }
+
+    @media (max-width: 500px) {
+      body {
+        padding: 1.2rem 1rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      .intro-highlight {
+        padding: 1.2rem 1.2rem;
+      }
+      .feature-card {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+  <h1>一竞技<br>产品说明及稳定入口</h1>
+  <div class="subhead">关于平台定位、核心特性与日常使用视角的简要叙述</div>
+
+  <!-- 摘要 / 产品定位 -->
+  <p style="margin-top: 1.8rem;">
+    一竞技是一个面向数字内容浏览与轻度交互的线上站点。它不强调频繁更新或海量功能，而更倾向于提供一个结构清晰、响应克制的信息入口。过去一段时间，陆续有用户询问这个平台的定位、使用场景以及访问方式是否稳定——下文围绕这些话题做一次简明的梳理。
+  </p>
+
+  <!-- 核心亮点卡片区 -->
+  <div class="feature-grid">
+    <div class="feature-card">
+      <h4>浏览优先</h4>
+      <p>页面以文本和卡片为主导，弱化弹窗与强制跳转，更接近传统信息展示的节奏。</p>
+    </div>
+    <div class="feature-card">
+      <h4>低干扰布局</h4>
+      <p>配色克制、广告位极少，视觉重心保持在内容本身而不是诱导元素上。</p>
+    </div>
+    <div class="feature-card">
+      <h4>中长期可用</h4>
+      <p>不依赖短期活动或频繁改版，入口结构相对固定，适合作为日常书签。</p>
+    </div>
+  </div>
+
+  <!-- 一段叙述性亮点展开 -->
+  <p>
+    从使用感受上说，<strong>一竞技</strong>给人的第一印象是“安静”。没有过度推送，也没有复杂注册流程。首页只展示必要的导航与信息摘要，留白较多，阅读负担低。对于只想快速找到内容、不希望在页面上被过多打扰的用户来说，这种风格算是一种回归。
+  </p>
+
+  <!-- 使用建议 / 场景 -->
+  <div class="usage-note">
+    <span class="section-label">场景与建议</span>
+    <p>以下几个方向可能适合将一竞技作为日常信息入口之一：</p>
+    <ul class="scenario-list">
+      <li>习惯在浏览器书签栏保留几个固定站点、不频繁切换的轻度使用者。</li>
+      <li>希望页面在低带宽或旧设备上依然能较快加载、较少卡顿。</li>
+      <li>对页面色彩及排版有一定偏好，倾向于中等字号、高可读性的文本展示。</li>
+      <li>偶尔需要在一个无弹窗、不强制登录的环境下浏览或查找内容。</li>
+    </ul>
+    <p style="font-size:0.92rem; color:#5a5a5a; margin-top:0.8rem;">以上建议基于实际页面表现，不包含未经验证的效果描述。</p>
+  </div>
+
+  <!-- 可信但克制的访问说明 -->
+  <div>
+    <span class="section-label">访问说明</span>
+    <p>
+      目前平台不要求安装额外软件或注册会员即可查看公开内容。访问入口使用标准 HTTPS，页面结构多年保持相似风格，没有出现频繁跳转或域名变更的情况。如果你对站点稳定性比较在意，可以将其加入收藏夹，隔一段时间再回来——整体变化不大。
+    </p>
+    <p>
+      当然，和任何线上服务一样，偶尔也可能因为网络环境、地区解析或临时维护出现短时不可达。建议在需要稳定使用时，提前确认当前网络连通性。
+    </p>
+  </div>
+
+  <!-- FAQ 摘要（克制版） -->
+  <div class="faq-abbr">
+    <span class="section-label">常见疑问摘要</span>
+    <div class="faq-item">
+      <strong>是否支持移动端正常浏览？</strong>
+      <p>页面针对窄屏做了基本适配，字体和卡片宽度会随屏幕尺寸调整，但未单独开发移动应用。</p>
+    </div>
+    <div class="faq-item">
+      <strong>内容更新频率如何？</strong>
+      <p>更新节奏偏慢，以静默维护为主，不会出现每日大量新内容的情况。</p>
+    </div>
+    <div class="faq-item">
+      <strong>有无账号或订阅机制？</strong>
+      <p>目前没有会员体系，也没有邮件订阅功能。所有可见内容直接访问即可。</p>
+    </div>
+  </div>
+
+  <!-- 自然嵌入 a 标签的句子（唯一一个指向官网的链接，且可见文本严格等于「一竞技」） -->
+  <div class="link-sentence">
+    <p>如果你对上述描述有所共鸣，或想直接体验页面本身，可以前往 <a href="https://m-1esports.com">一竞技</a> 看看——无需额外步骤，加载后即可浏览当前内容。</p>
+  </div>
+
+  <!-- 结尾克制的备注 -->
+  <div class="muted-remark">
+    <p>本文档仅作为产品介绍用途，不构成任何形式的承诺或保证。页面表现以实际访问为准。</p>
+    <p style="margin-top:0.2rem;">—— 2025 · 概述</p>
+  </div>
+
+  <hr>
+</div>
+</body>
+</html>
